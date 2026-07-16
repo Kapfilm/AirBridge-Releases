@@ -17,6 +17,8 @@ AirBridge передаёт файлы и текст между Android и Mac н
 
 <img src="media/AirBridge-Android.png" width="360" alt="AirBridge для Android">
 
+<img src="media/AirBridge-Android-Connected.png" width="360" alt="AirBridge на Android после подключения к Mac">
+
 ### macOS
 
 <img src="media/AirBridge-macOS.png" width="820" alt="AirBridge для macOS">
